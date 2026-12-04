@@ -1,0 +1,7 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-deep text-ink font-body antialiased}
+h1,h2,h3{@apply font-head tracking-tight}
+:focus-visible{outline:2px solid #7cc04a;outline-offset:2px}
+.inp{@apply w-full bg-deep border border-edge rounded px-3 py-2 text-sm placeholder:text-mute focus:border-grass outline-none}
+.btn{@apply inline-flex items-center gap-2 rounded bg-grass text-deep font-semibold px-4 py-2 text-sm hover:brightness-110 transition}
+.btn2{@apply inline-flex items-center gap-2 rounded border border-edge px-4 py-2 text-sm hover:bg-slab transition}
